@@ -35,26 +35,26 @@ Ainda são placeholders: o catálogo de Micro Apps, a agenda do calendário e o 
 
 Os prints abaixo foram tirados do app rodando localmente, com itens e sinais de exemplo criados só para a foto.
 
-| Second Brain em tela cheia | Session Handoff |
-| --- | --- |
+| Second Brain em tela cheia                                                                                     | Session Handoff                                               |
+| -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
 | ![Canvas do Second Brain com nós de repositório, áreas, skills e rotinas](docs/images/second-brain-canvas.png) | ![Painel de Session Handoff](docs/images/session-handoff.png) |
 
-| Work Queue e Focus Board | Agent Inbox e E-mail | Skills e Rotinas |
-| --- | --- | --- |
+| Work Queue e Focus Board                                                | Agent Inbox e E-mail                                                                | Skills e Rotinas                                                     |
+| ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
 | ![Work Queue e Today / Focus Board](docs/images/work-queue-e-focus.png) | ![Agent Inbox e painel de e-mail em modo demo](docs/images/agent-inbox-e-email.png) | ![Skills Deck e tabela de rotinas](docs/images/skills-e-rotinas.png) |
 
-| Celular | Login da versão hospedada |
-| --- | --- |
+| Celular                                      | Login da versão hospedada                                   |
+| -------------------------------------------- | ----------------------------------------------------------- |
 | ![Layout no celular](docs/images/mobile.png) | ![Tela de login com Clerk](docs/images/login-hospedado.png) |
 
 ## Dois modos de execução
 
-| | Local | Hospedado |
-| --- | --- | --- |
-| Quando | `npm run dev` na sua máquina | Deploy na Vercel (`VERCEL=1`) |
-| Login | Nenhum | Clerk, com organização obrigatória |
-| Dados | Arquivos JSON em `.developer-agentic-os/` dentro de cada repositório | Neon Postgres, todo registro com `tenant_id` |
-| Acesso ao GitHub | Token do `.env` | Cada organização do Clerk vira um tenant; a participação na org do GitHub é checada antes de mostrar dados do repositório |
+|                  | Local                                                                | Hospedado                                                                                                                 |
+| ---------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Quando           | `npm run dev` na sua máquina                                         | Deploy na Vercel (`VERCEL=1`)                                                                                             |
+| Login            | Nenhum                                                               | Clerk, com organização obrigatória                                                                                        |
+| Dados            | Arquivos JSON em `.developer-agentic-os/` dentro de cada repositório | Neon Postgres, todo registro com `tenant_id`                                                                              |
+| Acesso ao GitHub | Token do `.env`                                                      | Cada organização do Clerk vira um tenant; a participação na org do GitHub é checada antes de mostrar dados do repositório |
 
 ```mermaid
 flowchart LR
